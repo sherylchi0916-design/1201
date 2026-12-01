@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>島嶼小鎮複習測驗</title>
+  <style>
+    /* 移除預設邊距與捲軸，讓 3D 與 p5.js 畫布完整佔滿視窗 */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #8fd3e0;
+      user-select: none;
+    }
+    canvas {
+      display: block;
+    }
+  </style>
+  <!-- 載入 p5.js 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <!-- importmap 設定 three 模組來源 -->
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <!-- 以模組方式載入 sketch.js -->
+  <script type="module" src="./sketch.js"></script>
+</body>
+</html>
